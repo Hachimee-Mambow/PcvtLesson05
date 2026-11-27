@@ -1,0 +1,12 @@
+﻿@model IEnumerable<PcvtLesson05.Models.PcvtCategory>
+<ul class="list-group">
+    <li class="list-group-item active"> DANH MỤC </li>
+    @foreach (var item in Model)
+    {
+        <li class="list-group-item">
+            <a asp-controller="PcvtProduct" asp - action="Index" asp-route-categoryId="@item.CategoryId">
+                @item.CategoryName
+            </a>
+        </li>
+    }
+</ul>
